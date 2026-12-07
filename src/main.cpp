@@ -52,7 +52,7 @@ class $modify(AutoUI, EditorUI) {
         auto menu = CCMenu::create();
         menu->addChild(btn);
         auto win = CCDirector::get()->getWinSize();
-        menu->setPosition({win.width - 0.34f, win.height - 35.f});
+        menu->setPosition({win.width - 0.30f, win.height - 35.f});
         this->addChild(menu);
         return true;
     }
